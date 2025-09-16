@@ -1,0 +1,30 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+env/
+*.env/
+.venv/
+portafolio/  # si tu env de conda se llama así
+
+# Otros CSV grandes o datos locales
+*.csv
+!netflixData.csv  # Excepción: este CSV sí se sube
+
+# Logs y archivos temporales
+*.log
+*.tmp
+*.bak
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
